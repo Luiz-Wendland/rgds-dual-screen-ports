@@ -9,17 +9,17 @@
 - Evidence: [project README](https://github.com/Luiz-Wendland/zelda3-rgds#readme), [v1.0.0 release](https://github.com/Luiz-Wendland/zelda3-rgds/releases/tag/v1.0.0)
 - Repository: https://github.com/Luiz-Wendland/zelda3-rgds
 - Releases / download: https://github.com/Luiz-Wendland/zelda3-rgds/releases
-- Screenshot or video: not available
+- Screenshot or video: [project screenshots](https://github.com/Luiz-Wendland/zelda3-rgds/tree/main/docs/screenshots)
 
 | Field | Value |
 | --- | --- |
 | Base | `snesrev/zelda3` (via `samyost1/zelda3-android` `dual-screen` and `u/Haseoweasel`'s `Zelda3_RGDS`) |
 | Firmware used | Banana OS |
 | Version / release | v1.0.0 (2026-11-29) |
-| Top screen | Main SNES gameplay (OpenGL ES, optional `zfast-crt` toggle) |
-| Bottom screen | 1991 SNES-style HUD: Gear, Items, Overworld/Dungeon Map, Sidebar (counters, Y slot, Magic, Hearts), Settings/Remap |
+| Top screen | Gameplay (OpenGL ES, optional CRT filter) |
+| Bottom screen | Touchscreen interface: Gear, Items, overworld/dungeon map, counters, item slot, magic meter, hearts and settings |
 | Touchscreen | Yes (item equip, tab switching, dungeon floor selection, button remapping) |
-| Required original data | Legally obtained US SNES ROM (`zelda3.sfc`) |
+| Required original data | Legally obtained US ROM (`zelda3.sfc`) |
 
 ## Notes
 
