@@ -61,6 +61,7 @@ Simple mirroring, a disabled lower display, and generic PortMaster compatibility
 | [Slay the Spire](ports/slay-the-spire.md) | Plus | Linux/Wayland + PortMaster | Interactive cards | [Experimental build](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases) |
 | [GTA III](ports/gta-iii.md) | Plus | ARM64 Linux | HUD & camera | [Source](https://github.com/lualiliu/REGTA-RGDSPLUSPort-Complete) |
 | [AM2R](ports/am2r.md) | RG DS | Stock Linux | Interactive map | [Beta](https://github.com/PatchDev-AM2ARM/AM2ARM/releases) |
+| [The Legend of Zelda: A Link to the Past](ports/zelda3.md) | Plus | Banana OS | Interactive 1991 SNES HUD & map | [Release](https://github.com/Luiz-Wendland/zelda3-rgds/releases) |
 
 Status, year, base engine and the full description of each adaptation are on the linked page.
 
