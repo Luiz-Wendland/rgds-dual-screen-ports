@@ -51,35 +51,24 @@ Simple mirroring, a disabled lower display, and generic PortMaster compatibility
 
 ## Catalog
 
-| Game | Device | Firmware | Dual-screen feature | Status |
+| Game | Device | Firmware | Dual-screen feature | Download |
 | --- | --- | --- | --- | --- |
-| [Silent Hill](ports/silent-hill.md) | RG DS Plus | ROCKNIXDS 1.6.3-plus | Inventory & map | Released |
-| [Red Alert](ports/red-alert.md) | RG DS Plus | ROCKNIXDS 1.6.3-plus | Tactical interface | Released |
-| [Balatro](ports/balatro.md) | RG DS Plus | Linux (Wayland) | Interactive cards | Released |
-| [Stardew Valley](ports/stardew-valley.md) | RG DS Plus | Linux ARM64 (Wayland) | Secondary UI / extended view | Released |
-| [Diablo II](ports/diablo-ii.md) | RG DS Plus | Linux/Wayland + PortMaster | Extended view | Released |
-| [Slay the Spire](ports/slay-the-spire.md) | RG DS Plus | Linux/Wayland + PortMaster | Interactive cards | Experimental |
-| [GTA III](ports/gta-iii.md) | RG DS Plus | ARM64 Linux | HUD & camera | Source only |
-| [AM2R](ports/am2r.md) | RG DS | Stock Linux 1.1-261008 | Interactive map | Beta |
+| [Silent Hill](ports/silent-hill.md) | Plus | ROCKNIXDS | Inventory & map | [Release](https://github.com/aumVilohm/silent-hill-ds-plus/releases) |
+| [Red Alert](ports/red-alert.md) | Plus | ROCKNIXDS | Tactical interface | [Release](https://github.com/aumVilohm/red-alert-ds-plus/releases) |
+| [Balatro](ports/balatro.md) | Plus | Linux (Wayland) | Interactive cards | [Release](https://github.com/LPF970915/Balatro-for-RGDSplus/releases) |
+| [Stardew Valley](ports/stardew-valley.md) | Plus | Linux ARM64 (Wayland) | Secondary UI / extended view | [Release](https://github.com/LPF970915/Stardew-Valley-for-RGDSplus/releases) |
+| [Diablo II](ports/diablo-ii.md) | Plus | Linux/Wayland + PortMaster | Extended view | [Release](https://github.com/LPF970915/Diablo-II-for-RGDSplus/releases) |
+| [Slay the Spire](ports/slay-the-spire.md) | Plus | Linux/Wayland + PortMaster | Interactive cards | [Experimental build](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases) |
+| [GTA III](ports/gta-iii.md) | Plus | ARM64 Linux | HUD & camera | [Source](https://github.com/lualiliu/REGTA-RGDSPLUSPort-Complete) |
+| [AM2R](ports/am2r.md) | RG DS | Stock Linux | Interactive map | [Beta](https://github.com/PatchDev-AM2ARM/AM2ARM/releases) |
 
-One line per entry, with the individual page holding the full details:
-
-| Game | Year | Base | Second screen |
-| --- | --- | --- | --- |
-| Silent Hill | 1999 | Silent Hill PC Port | Inventory, map and item management |
-| Red Alert | 1996 | Vanilla Conquer | Radar and army statistics |
-| Balatro | 2024 | LÖVE/Lua | Cards, shop, blinds and buttons |
-| Stardew Valley | 2016 | .NET 6 + SMAPI | Inventory, crafting, calendar, map and farm |
-| Diablo II | 2000 | notaz ARM 1.13d port | Continuous world across both displays |
-| Slay the Spire | 2019 | Java 17 ARM64 | Cards and actions |
-| GTA III | 2001 | re3 + librw + SDL2 | Radar, HUD and camera control |
-| AM2R | 2016 | GameMaker / AM2R Community Updates | Interactive map and HUD |
+Status, year, base engine and the full description of each adaptation are on the linked page.
 
 ## Work in Progress
 
 For projects that have **demonstrated** dual-screen operation on the device but have not published the adaptation yet. A link to the original demonstration is mandatory.
 
-Nothing is listed here yet. BioShock and Super Mario Galaxy were mentioned as possible candidates, but no original demonstration or developer declaration has been verified for this catalog, so they are not entries. Technical potential alone is never enough.
+Nothing is listed here yet. Technical potential alone is never enough.
 
 ## Excluded
 
@@ -95,11 +84,11 @@ Every entry must provide:
 - The verification level, distinguishing a developer declaration from a developer hardware test and from an independent community test.
 - A screenshot or video showing both screens, when one is available.
 
+No developer-published dual-screen captures were found in the source repositories or releases as of 2026-11-28. If you have one, open a PR with the original link and credit the author.
+
+Compatibility with BananaOS or any other firmware is not tracked separately. When someone tests a port, the result goes on that game's page, with a link to the evidence. There is no roadmap and no promise of future ports or tests here.
+
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full template.
-
-## Firmware compatibility
-
-Compatibility with other firmwares — including BananaOS — is added only after a real test. The current factual status is in [`docs/bananaos.md`](docs/bananaos.md). There is no roadmap and no promise of future ports or tests here.
 
 ## Contributing
 
