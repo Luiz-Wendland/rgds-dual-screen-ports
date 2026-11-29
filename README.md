@@ -24,6 +24,19 @@ A game is listed only when it is an existing game (not homebrew made for the dev
 
 Details, evidence links and limitations are on each game's page. Only Zelda3 links dual-screen captures; no other developer-published capture was found at last review.
 
+## 3DS recompilations (Pocket Native)
+
+[Pocket Native](https://github.com/whovian64/pocket-native) recompiles a 3DS game's code on your PC into a native handheld build. The 3DS top screen goes to the RG DS top panel and the bottom screen to the bottom panel, both touchscreens work, and L2/FN+L1 swaps them. ROCKNIX and Android are covered; under BananaOS both panels light up from Pocket Native 0.6.0 on the RG DS and RG DS Plus, with no per-game Linux report yet. Android-only reports are out of scope. No binaries or game data ship — you build from your own dump and keys. Evidence below is pinned to [upstream `6faa8169`][pn-compat], reviewed 2026-11-29.
+
+| Game | Device | Build | Context | Verification |
+| --- | --- | --- | --- | --- |
+| [Pokémon Omega Ruby and Alpha Sapphire][pn-compat] | RG DS | ROCKNIX, PN 0.4.9 | Plays well upstream: Alpha Sapphire averaged 98% speed. Version 0.4.7 stuttered less and ran cooler than 0.4.6; per-game options cover outlines, battle shading and the battle menu. | Hardware-tested (community) |
+| [Fantasy Life][pn-compat] | RG DS | ROCKNIX, PN 0.5.0 | Plays well upstream: full speed through a 48-minute log, dipping only while first-run shaders build. | Hardware-tested (community) |
+| [Final Fantasy Explorers][pn-compat] | RG DS | ROCKNIX, PN 0.5.0 | Plays well upstream: full speed through a 6-minute log once the first shaders build. | Hardware-tested (community) |
+| [Tomodachi Life][pn-compat] | RG DS | ROCKNIX, PN 0.5.0 | Plays well upstream: full speed through a 6-minute log. | Hardware-tested (community) |
+
+[pn-compat]: https://github.com/whovian64/pocket-native/blob/6faa816914e1a2c96b54b56788f65d51afae578a/docs/compatibility.md
+
 ## Work in progress
 
 None. A row needs a linked demonstration of dual-screen operation on the device, not just technical potential.

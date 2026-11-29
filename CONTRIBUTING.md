@@ -11,6 +11,10 @@ This repository is a factual catalog of game ports with device-specific dual-scr
 
 If a criterion cannot be proven, do not add a regular entry. Put the project in the **Work in Progress** section only when dual-screen operation has been demonstrated on the device, or in `docs/excluded.md` with the reason.
 
+## Pocket Native rows
+
+Games recompiled with [Pocket Native](https://github.com/whovian64/pocket-native) go in the dedicated README section, not in the main catalog or `ports/`. Require an explicit RG DS or RG DS Plus report on Linux (ROCKNIX or BananaOS) in the upstream compatibility list, with firmware, Pocket Native version and a link pinned to that revision. Android-only reports do not qualify. Use `Hardware-tested (community)` for tester reports collected by the developer.
+
 ## Required evidence
 
 These are mandatory for every entry:
