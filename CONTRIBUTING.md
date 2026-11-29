@@ -6,21 +6,21 @@ This repository is a factual catalog of game ports with device-specific dual-scr
 
 - [ ] An **existing game**, not a homebrew originally created for the device.
 - [ ] Runs on **Linux**, without depending on an Android runtime.
-- [ ] Has **real dual-screen support** — not just the lower display turned off.
+- [ ] Has **real dual-screen support** — not simple mirroring and not just the lower display turned off.
 - [ ] Support for the **RG DS or RG DS Plus is explicitly declared by the developer**.
 
-If a criterion cannot be proven, do not add a regular entry. Put the project in the **Work in Progress** section only when dual-screen operation has been demonstrated on the device, or in `docs/excluded.md` with the reason.
+If a criterion cannot be proven, do not add a regular entry. Put the project in the **Work in Progress** section only when dual-screen operation has been demonstrated on the device or in QEMU, or in `docs/excluded.md` with the reason. Label QEMU-only evidence as not tested on hardware.
 
 ## Pocket Native rows
 
-Games recompiled with [Pocket Native](https://github.com/whovian64/pocket-native) go in the dedicated README section, not in the main catalog or `ports/`. Require an explicit RG DS or RG DS Plus report on Linux (ROCKNIX or BananaOS) in the upstream compatibility list, with firmware, Pocket Native version and a link pinned to that revision. Android-only reports do not qualify. Use `Hardware-tested (community)` for tester reports collected by the developer.
+Games recompiled with [Pocket Native](https://github.com/whovian64/pocket-native) go in the dedicated README section, not in the main catalog or `ports/`. Require an explicit RG DS or RG DS Plus report on Linux (ROCKNIX or BananaOS) in the upstream compatibility list, with firmware, Pocket Native version and a link pinned to that revision. Android-only reports do not qualify. Use `Hardware-tested (community)` for tester reports collected by the developer. Keep the upstream playability rating (`Upstream status`) separate from the dual-screen `Verification`, and set `BananaOS` to `Not tested` unless a per-game report exists.
 
 ## Required evidence
 
 These are mandatory for every entry:
 
 1. **A direct link to the evidence** — the README section, release notes, commit or demonstration where the developer declares dual-screen support. A link to the repository root alone is not enough.
-2. **Exact device model and firmware** used by the developer.
+2. **Exact device model**, plus firmware only when the developer names it. Record Wayland, ARM64 and PortMaster as stack details, not as firmware.
 3. **Last-reviewed date** in `YYYY-MM-DD` format.
 4. **Verification level**, one of:
    - `Declared` — documented by the developer, no linked hardware test.
@@ -51,7 +51,8 @@ Create `ports/<slug>.md` and add one row to the main table in `README.md`.
 | Field | Value |
 | --- | --- |
 | Base | engine or port used |
-| Firmware used | exact firmware and version |
+| Firmware used | exact firmware and version, or `Not specified` |
+| Stack | runtime details (Wayland, ARM64, PortMaster), not firmware |
 | Version / release | version and documented date |
 | Top screen | what is displayed |
 | Bottom screen | what is displayed |
