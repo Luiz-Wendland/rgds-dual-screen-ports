@@ -2,7 +2,7 @@
 
 Catalog of existing Linux games adapted to use both screens of the Anbernic RG DS and RG DS Plus. Each entry links to the developer's project; this repo hosts no ports, ROMs or binaries.
 
-A game is listed only when it is an existing game (not homebrew made for the device), runs on Linux without an Android runtime, and the developer explicitly declares real dual-screen support for the RG DS or RG DS Plus. Simple mirroring and a disabled lower screen do not count. AM2R is included as a port of an existing game, with that caveat.
+A game is listed only when it is an existing game (not homebrew made for the device), runs on Linux without an Android runtime, and the developer explicitly declares real dual-screen support for the RG DS or RG DS Plus. Simple mirroring and a disabled lower screen do not count. AM2R is included as a port of an existing game, with that caveat. A project with neither a published build nor a demonstration of running on the device stays out of the catalog, even if its code targets the hardware.
 
 ## Catalog
 
@@ -13,11 +13,11 @@ Eight entries, grouped by device. Evidence links, install requirements and limit
 | Game | Firmware tested | Second screen | State | Download |
 | --- | --- | --- | --- | --- |
 | **[Silent Hill](ports/silent-hill.md)** | ROCKNIXDS 1.6.3-plus | Live inventory, map and options | Released · hardware-tested | [Release](https://github.com/aumVilohm/silent-hill-ds-plus/releases) |
-| **[Red Alert](ports/red-alert.md)** | ROCKNIXDS 1.6.3-plus | Radar, army stats, construction | Released · declared | [Release](https://github.com/aumVilohm/red-alert-ds-plus/releases) |
+| **[Red Alert](ports/red-alert.md)** | ROCKNIXDS 1.6.3-plus | Battlefield and construction | Released · declared | [Release](https://github.com/aumVilohm/red-alert-ds-plus/releases) |
 | **[Balatro](ports/balatro.md)** | Not specified ¹ | Cards, shop, blinds, buttons | Pre-release · hardware-tested | [Release](https://github.com/LPF970915/Balatro-for-RGDSplus/releases) |
 | **[Stardew Valley](ports/stardew-valley.md)** | Not specified ¹ | Inventory, crafting, map, quests, farm | Released · hardware-tested (partial) | [Release](https://github.com/LPF970915/Stardew-Valley-for-RGDSplus/releases) |
 | **[Diablo II](ports/diablo-ii.md)** | Not specified ¹ | Continuous world across both panels | Released · hardware-tested | [Release](https://github.com/LPF970915/Diablo-II-for-RGDSplus/releases) |
-| **[Slay the Spire](ports/slay-the-spire.md)** | Not specified ¹ | Hand, actions, shop, map | Experimental · declared | [Build](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases) |
+| **[Slay the Spire](ports/slay-the-spire.md)** | Not specified ¹ | Hand and action area | Experimental · declared | [Build](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases) |
 | **[The Legend of Zelda: A Link to the Past](ports/zelda3.md)** | BananaOS | Items, map, counters, hearts, settings | Released · hardware-tested | [Release](https://github.com/Luiz-Wendland/zelda3-rgds/releases) |
 
 ### RG DS (original)
@@ -33,7 +33,7 @@ Eight entries, grouped by device. Evidence links, install requirements and limit
 - **Firmware tested** is the build the developer names. Wayland, ARM64 and PortMaster are stack details and stay on each game's page.
 - **Caveats:** Balatro's R4.5 is published as a GitHub pre-release. Stardew Valley passed interface captures on hardware, but a known out-of-memory fault is unfixed. Diablo II needs an external ARM core and bundled Wine/Weston runtimes, so it is not a self-contained native port.
 
-No hardware test was run for this catalog; last reviewed 2026-12-01. Only Zelda3 publishes linkable dual-screen captures — Balatro, Stardew Valley and Diablo II report capture-based checks in their release notes without linking images.
+No hardware test was run for this catalog; last reviewed 2026-12-01. No public dual-screen capture beyond Zelda3's was located during the review — Balatro, Stardew Valley and Diablo II describe capture-based checks in their release notes without linking images.
 
 ## Not catalogued
 

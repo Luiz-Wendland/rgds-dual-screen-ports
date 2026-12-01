@@ -16,8 +16,8 @@
 | Firmware tested | Not specified |
 | Stack | Linux/Wayland, dual 1024×768 panels, bundled Java 17 and Weston |
 | Version | Test build (package baseline `20260924-02`) |
-| Top screen | Combat, characters, maps, merchants and events |
-| Bottom screen | Hand, actions, shop and map screens |
+| Top screen | Combat, map, characters, merchants and main cutscenes |
+| Bottom screen | Hand and action area; menu pages (tutorial, rewards, shop, map, deck, relics, potions, settings) are split between the screens |
 | Touchscreen | Yes, on device-local coordinates; precision not yet accepted |
 | Required original data | `desktop-1.0.jar` from the Steam/PC release |
 

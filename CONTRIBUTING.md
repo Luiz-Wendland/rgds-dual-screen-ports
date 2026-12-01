@@ -9,7 +9,7 @@ This repository is a factual catalog of game ports with device-specific dual-scr
 - [ ] Has **real dual-screen support** — not simple mirroring and not just the lower display turned off.
 - [ ] Support for the **RG DS or RG DS Plus is explicitly declared by the developer**.
 
-If a criterion cannot be proven, do not add a catalog row. Put the project in `docs/excluded.md` with the reason, or in the README's **Not catalogued** section when it has device-specific code but no release or hardware report. Label QEMU-only evidence as not tested on hardware.
+If a criterion cannot be proven, do not add a catalog row. A project with neither a published build nor a demonstration of running on the device does not qualify, even when its code targets the hardware — put it in `docs/excluded.md` with the reason, or in the README's **Not catalogued** section. Label QEMU-only evidence as not tested on hardware.
 
 ## Pocket Native rows
 
