@@ -1,34 +1,31 @@
 # Grand Theft Auto III (2001)
 
-**Device:** RG DS Plus — declared  
-**Category:** Interactive UI  
-**Status:** Source only  
-**Verification:** Declared  
-**Last reviewed:** 2026-11-28
+**Device:** RG DS Plus
+**Category:** Interactive UI
+**Status:** Source only — not catalogued
+**Verification:** Declared
+**Last reviewed:** 2026-12-01
 
 - Evidence: [project README](https://github.com/lualiliu/REGTA-RGDSPLUSPort-Complete#readme)
 - Repository: https://github.com/lualiliu/REGTA-RGDSPLUSPort-Complete
-- Releases / download: no published binary; source and build scripts only
-- Screenshot or video: not available in the compiled sources
+- Releases: none published (checked 2026-12-01)
+- Capture: none
 
 | Field | Value |
 | --- | --- |
 | Base | re3, librw and SDL2 |
-| Firmware used | ARM64 Linux |
-| Version / release | Not specified in the compiled sources |
+| Firmware tested | Not specified |
+| Stack | ARM64 Linux |
+| Version | Not stated by the developer |
 | Top screen | Game world |
 | Bottom screen | Radar, HUD and camera control |
 | Touchscreen | Camera movement |
-| Required original data | Original PC copy of GTA III |
+| Required original data | PC copy of GTA III |
 
 ## Notes
 
-Notable for reusing an adaptation originally developed for the Nintendo 3DS. Although the repository name mentions Vice City and Liberty City Stories, only GTA III is explicitly marked as compatible with the RG DS Plus. No published binaries or reliable benchmarks were found.
+The tree carries RG DS Plus build and deploy scripts (`scripts/build-rgds.sh`, `scripts/deploy-rgds.sh`) and reuses an adaptation first written for the Nintendo 3DS. Of the three games in the repository, only GTA III is marked for the RG DS Plus; the Linux preview is a 2048×768 single window.
 
-## Criteria
+## Why it is not in the catalog
 
-- [x] Existing game
-- [x] Linux, no Android dependency
-- [x] Real dual-screen support
-- [x] Device support declared by the developer
-- [ ] Published binary — not an inclusion criterion, but note the source-only status
+There is device-specific code but no published binary, no gameplay report and no dual-screen demonstration. Build scripts are not evidence that the game runs. The page stays as a record of the check; it moves into the catalog only if a release or a hardware report appears.

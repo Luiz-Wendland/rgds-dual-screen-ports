@@ -1,33 +1,30 @@
 # Balatro (2024)
 
-**Device:** RG DS Plus — confirmed  
-**Category:** Interactive UI  
-**Status:** Released  
-**Verification:** Hardware-tested (developer)  
-**Last reviewed:** 2026-11-28
+**Device:** RG DS Plus
+**Category:** Interactive UI
+**Status:** Pre-release
+**Verification:** Hardware-tested (developer)
+**Last reviewed:** 2026-12-01
 
-- Evidence: [project README](https://github.com/LPF970915/Balatro-for-RGDSplus#readme), [releases](https://github.com/LPF970915/Balatro-for-RGDSplus/releases)
+- Evidence: [project README](https://github.com/LPF970915/Balatro-for-RGDSplus#readme), [R4.5 release](https://github.com/LPF970915/Balatro-for-RGDSplus/releases/tag/r4.5)
 - Repository: https://github.com/LPF970915/Balatro-for-RGDSplus
-- Releases / download: https://github.com/LPF970915/Balatro-for-RGDSplus/releases
-- Screenshot or video: see the evidence links; no separate capture was compiled here
+- Capture: the R4.5 notes describe real-device screenshots; none is linked
 
 | Field | Value |
 | --- | --- |
 | Base | LÖVE/Lua |
-| Firmware used | Linux with Wayland |
-| Version / release | Documented revision R4.5 |
-| Top screen | Score, multipliers and round information |
-| Bottom screen | Cards, shop, blinds and buttons |
+| Firmware tested | Not specified |
+| Stack | Linux/Wayland, dual 1024×768 panels, gt9xx touch, bundled runtime |
+| Version | R4.5, tagged upstream as a pre-release (2026-09-22) |
+| Top screen | Blind, chips × mult, round score and round information |
+| Bottom screen | Deck, hand, shop, blind selection and main buttons |
 | Touchscreen | Yes |
-| Required original data | Original `Balatro.exe`, version 1.0.1o |
+| Required original data | `Balatro.exe` version 1.0.1o (`1.0.1o-FULL`, `1.0.1o` or `PROD_PC_Console`) |
 
 ## Notes
 
-The installer extracts resources from the original executable without running the Windows game. The developer documents regression tests, save checks and visual tests on real hardware.
+The installer extracts the game content from the original executable without running the Windows build, then patches and verifies it. Saves live in `Ports/BalatroDual/saves/`.
 
-## Criteria
+## Limitations
 
-- [x] Existing game
-- [x] Linux, no Android dependency
-- [x] Real dual-screen support
-- [x] Device support declared by the developer
+The author states the acceptance work is not equivalent to testing every deck, every mechanic, long-term stability or full physical-touch acceptance. R4.5 is a GitHub pre-release, not a stable line. Only the RGDSplus panel/touch configuration is validated; other devices and firmwares are unsupported.

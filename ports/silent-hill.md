@@ -1,33 +1,30 @@
 # Silent Hill (1999)
 
-**Device:** RG DS Plus — confirmed  
-**Category:** Dedicated UI  
-**Status:** Released  
-**Verification:** Hardware-tested (developer)  
-**Last reviewed:** 2026-11-28
+**Device:** RG DS Plus
+**Category:** Dedicated UI
+**Status:** Released
+**Verification:** Hardware-tested (developer)
+**Last reviewed:** 2026-12-01
 
-- Evidence: [project README](https://github.com/aumVilohm/silent-hill-ds-plus#readme), [releases](https://github.com/aumVilohm/silent-hill-ds-plus/releases)
+- Evidence: [project README](https://github.com/aumVilohm/silent-hill-ds-plus#readme), [1.0 release](https://github.com/aumVilohm/silent-hill-ds-plus/releases)
 - Repository: https://github.com/aumVilohm/silent-hill-ds-plus
-- Releases / download: https://github.com/aumVilohm/silent-hill-ds-plus/releases
-- Screenshot or video: see the evidence links; no separate capture was compiled here
+- Capture: none published separately; the release notes describe the two-screen layout
 
 | Field | Value |
 | --- | --- |
-| Base | Silent Hill PC Port |
-| Firmware used | ROCKNIXDS 1.6.3-plus |
-| Version / release | 1.0 |
+| Base | Silent Hill PC Port (`silent-hill-decomp`, pc-port branch) |
+| Firmware tested | ROCKNIXDS 1.6.3-plus (ROCKNIX 20261001) |
+| Stack | Native ARM64, no emulation |
+| Version | 1.0 |
 | Top screen | Gameplay |
-| Bottom screen | Inventory, map and item management |
-| Touchscreen | Yes |
-| Required original data | US PS1 disc, version 1.1 |
+| Bottom screen | Original inventory, map, options and exit, running live |
+| Touchscreen | Yes; Select hands the pad to the bottom screen as well |
+| Required original data | North American PS1 disc, SLUS-00707 version 1.1, as BIN/CUE |
 
 ## Notes
 
-The world keeps running while the player uses the inventory on the lower screen. This is a native execution, not PS1 emulation. The developer reports a steady 30 FPS with CPU up to 1608 MHz and GPU up to 600 MHz, without using the maximum performance profile.
+The world keeps running while the player uses the inventory on the lower screen. The developer reports a steady 30 FPS with the middle performance profile (CPU up to 1608 MHz, GPU up to 600 MHz), without the maximum profile.
 
-## Criteria
+## Limitations
 
-- [x] Existing game
-- [x] Linux, no Android dependency
-- [x] Real dual-screen support
-- [x] Device support declared by the developer
+Early release: the developer warns that bugs are expected, some of them coming from the Silent Hill PC Port itself. Only the RG DS Plus on ROCKNIXDS 1.6.3-plus is documented.

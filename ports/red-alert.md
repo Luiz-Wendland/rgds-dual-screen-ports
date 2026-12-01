@@ -1,33 +1,30 @@
 # Command & Conquer: Red Alert (1996)
 
-**Device:** RG DS Plus — confirmed  
-**Category:** Interactive UI  
-**Status:** Released  
-**Verification:** Declared  
-**Last reviewed:** 2026-11-28
+**Device:** RG DS Plus
+**Category:** Interactive UI
+**Status:** Released
+**Verification:** Declared
+**Last reviewed:** 2026-12-01
 
-- Evidence: [project README](https://github.com/aumVilohm/red-alert-ds-plus#readme), [releases](https://github.com/aumVilohm/red-alert-ds-plus/releases)
+- Evidence: [project README](https://github.com/aumVilohm/red-alert-ds-plus#readme), [1.0 release](https://github.com/aumVilohm/red-alert-ds-plus/releases)
 - Repository: https://github.com/aumVilohm/red-alert-ds-plus
-- Releases / download: https://github.com/aumVilohm/red-alert-ds-plus/releases
-- Screenshot or video: see the evidence links; no separate capture was compiled here
+- Capture: none published separately
 
 | Field | Value |
 | --- | --- |
 | Base | Vanilla Conquer |
-| Firmware used | ROCKNIXDS 1.6.3-plus |
-| Version / release | 1.0 |
+| Firmware tested | ROCKNIXDS 1.6.3-plus |
+| Stack | Native ARM64 Linux |
+| Version | 1.0 |
 | Top screen | Radar and army statistics |
-| Bottom screen | Battlefield and construction |
-| Touchscreen | Unit selection, movement and construction |
-| Required original data | Not specified in the compiled sources |
+| Bottom screen | Battlefield and construction panel |
+| Touchscreen | Stylus: tap and drag to select, issue orders and place buildings |
+| Required original data | Four original USA disc archives: Red Alert Allied, Red Alert Soviet, Counterstrike and The Aftermath, each as CUE plus separate BIN tracks (data track MODE1/2352) |
 
 ## Notes
 
-Built by the same developer as Silent Hill. The implementation adapts the physical controls and the stylus to the original RTS, including control groups and five zoom levels. The package covers the campaigns and the Counterstrike and The Aftermath expansions.
+The package covers both campaigns and the Counterstrike and The Aftermath expansions. The adaptation adds the physical controls and stylus to the original RTS, including control groups and five zoom levels. Installation needs about 1.5 GB on the device and 3 GB free on the PC while preparing the discs.
 
-## Criteria
+## Limitations
 
-- [x] Existing game
-- [x] Linux, no Android dependency
-- [x] Real dual-screen support
-- [x] Device support declared by the developer
+The developer documents the port but links no hardware test, so the row stays `Declared`. The ready-to-copy output must be rebuilt if the preparation step is repeated.

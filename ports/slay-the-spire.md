@@ -1,33 +1,30 @@
 # Slay the Spire (2019)
 
-**Device:** RG DS Plus — declared  
-**Category:** Interactive UI  
-**Status:** Experimental  
-**Verification:** Declared  
-**Last reviewed:** 2026-11-28
+**Device:** RG DS Plus
+**Category:** Interactive UI
+**Status:** Experimental
+**Verification:** Declared
+**Last reviewed:** 2026-12-01
 
 - Evidence: [project README](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus#readme), [releases](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases)
 - Repository: https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus
-- Releases / download: https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases
-- Screenshot or video: see the evidence links; no separate capture was compiled here
+- Capture: none published separately
 
 | Field | Value |
 | --- | --- |
-| Base | Java 17 ARM64 |
-| Firmware used | Linux/Wayland and PortMaster |
-| Version / release | Experimental release |
-| Top screen | Combat, characters and maps |
-| Bottom screen | Cards and actions |
-| Touchscreen | Not specified in the compiled sources |
-| Required original data | Original `desktop-1.0.jar` |
+| Base | Java 17 ARM64, PortMaster environment |
+| Firmware tested | Not specified |
+| Stack | Linux/Wayland, dual 1024×768 panels, bundled Java 17 and Weston |
+| Version | Test build (package baseline `20260924-02`) |
+| Top screen | Combat, characters, maps, merchants and events |
+| Bottom screen | Hand, actions, shop and map screens |
+| Touchscreen | Yes, on device-local coordinates; precision not yet accepted |
+| Required original data | `desktop-1.0.jar` from the Steam/PC release |
 
 ## Notes
 
-The package includes Java and Weston for offline installation. The adaptation also covers merchants, rewards, relics, potions and events. The developer warns that not all mechanics have been validated.
+The first launch generates a patched JAR and texture cache from the original JAR; later launches reuse them. The offline runtime ships with the package, so PortMaster is not asked to download dependencies.
 
-## Criteria
+## Limitations
 
-- [x] Existing game
-- [x] Linux, no Android dependency
-- [x] Real dual-screen support
-- [x] Device support declared by the developer
+The author labels it a test release: the full run, all mechanics, physical-touch precision, other firmware builds and long-term stability are not yet validated. Software injection, replay and screenshots do not replace real touch testing.
