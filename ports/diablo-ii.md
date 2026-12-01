@@ -1,7 +1,6 @@
 # Diablo II (2000)
 
 **Device:** RG DS Plus
-**Category:** Extended View
 **Status:** Released
 **Verification:** Hardware-tested (developer)
 **Last reviewed:** 2026-12-01
@@ -13,7 +12,7 @@
 | Field | Value |
 | --- | --- |
 | Base | notaz 1.13d ARM core plus a local adaptation layer |
-| Firmware tested | Not specified |
+| Firmware | Not specified |
 | Stack | Linux/Wayland and PortMaster, bundled Wine/Weston runtimes |
 | Version | RC49 (`20261026-player-rc49`), 2026-10-26 |
 | Top screen | Upper half of the continuous game world |
@@ -23,7 +22,7 @@
 
 ## Notes
 
-The original 10×4 inventory is preserved. RC37 introduced the session-scoped `tpctrl` handoff and a contact filter that requires fresh coordinates, width 25–100 and a 45 ms confirmation. RC49 fixed the frozen-pose sliding after stamina exhaustion, moved walk/run to L3 and replaced the cross-window mouse click with native target interaction.
+The original 10×4 inventory is preserved. RC49 fixed the frozen-pose sliding after stamina exhaustion, moved walk/run to L3 and replaced the old cross-window mouse click with native target interaction, which removes the crash when talking to NPCs.
 
 ## Limitations
 

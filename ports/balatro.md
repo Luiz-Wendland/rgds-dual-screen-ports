@@ -1,7 +1,6 @@
 # Balatro (2024)
 
 **Device:** RG DS Plus
-**Category:** Interactive UI
 **Status:** Pre-release
 **Verification:** Hardware-tested (developer)
 **Last reviewed:** 2026-12-01
@@ -13,17 +12,17 @@
 | Field | Value |
 | --- | --- |
 | Base | LÖVE/Lua |
-| Firmware tested | Not specified |
+| Firmware | Not specified |
 | Stack | Linux/Wayland, dual 1024×768 panels, gt9xx touch, bundled runtime |
 | Version | R4.5, tagged upstream as a pre-release (2026-09-22) |
 | Top screen | Blind, chips × mult, round score and round information |
-| Bottom screen | Deck, hand, shop, blind selection and main buttons |
+| Bottom screen | Card table, hand, shop, blind selection and main buttons |
 | Touchscreen | Yes |
 | Required original data | `Balatro.exe` version 1.0.1o (`1.0.1o-FULL`, `1.0.1o` or `PROD_PC_Console`) |
 
 ## Notes
 
-The installer extracts the game content from the original executable without running the Windows build, then patches and verifies it. Saves live in `Ports/BalatroDual/saves/`.
+The installer extracts the game content from the original executable without running the Windows build, then patches and verifies it. Saves live in `Ports/BalatroDual/saves/`. The project's porting guide records an earlier user confirmation that physical touch worked on the device.
 
 ## Limitations
 

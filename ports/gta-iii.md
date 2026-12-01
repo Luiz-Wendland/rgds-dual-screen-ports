@@ -1,7 +1,6 @@
 # Grand Theft Auto III (2001)
 
 **Device:** RG DS Plus
-**Category:** Interactive UI
 **Status:** Source only — not catalogued
 **Verification:** Declared
 **Last reviewed:** 2026-12-01
@@ -14,7 +13,7 @@
 | Field | Value |
 | --- | --- |
 | Base | re3, librw and SDL2 |
-| Firmware tested | Not specified |
+| Firmware | Not specified |
 | Stack | ARM64 Linux |
 | Version | Not stated by the developer |
 | Top screen | Game world |

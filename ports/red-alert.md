@@ -1,7 +1,6 @@
 # Command & Conquer: Red Alert (1996)
 
 **Device:** RG DS Plus
-**Category:** Interactive UI
 **Status:** Released
 **Verification:** Declared
 **Last reviewed:** 2026-12-01
@@ -13,7 +12,7 @@
 | Field | Value |
 | --- | --- |
 | Base | Vanilla Conquer |
-| Firmware tested | ROCKNIXDS 1.6.3-plus |
+| Firmware | ROCKNIXDS 1.6.3-plus (required by the developer) |
 | Stack | Native ARM64 Linux |
 | Version | 1.0 |
 | Top screen | Radar and army statistics |
@@ -27,4 +26,4 @@ The package covers both campaigns and the Counterstrike and The Aftermath expans
 
 ## Limitations
 
-The developer documents the port but links no hardware test, so the row stays `Declared`. The ready-to-copy output must be rebuilt if the preparation step is repeated.
+The developer documents the port and the required firmware but links no hardware test, so the row stays `Declared`. The ready-to-copy output must be rebuilt if the preparation step is repeated.

@@ -1,9 +1,8 @@
 # Stardew Valley (2016)
 
 **Device:** RG DS Plus
-**Category:** Hybrid
 **Status:** Released
-**Verification:** Hardware-tested (developer, interface checks only)
+**Verification:** Hardware-tested (developer, partial)
 **Last reviewed:** 2026-12-01
 
 - Evidence: [project README](https://github.com/LPF970915/Stardew-Valley-for-RGDSplus#readme), [20261019-01 release notes](https://github.com/LPF970915/Stardew-Valley-for-RGDSplus/blob/main/docs/RELEASE_20261019-01.zh-CN.md)
@@ -13,7 +12,7 @@
 | Field | Value |
 | --- | --- |
 | Base | .NET 6 (6.0.32) and SMAPI 4.5.2 |
-| Firmware tested | Not specified |
+| Firmware | Not specified |
 | Stack | ARM64 Linux/Wayland, dual 1024×768 panels |
 | Version | Release 20261019-01; game 1.6.15.24356 |
 | Top screen | Game world |

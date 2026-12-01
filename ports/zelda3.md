@@ -1,7 +1,6 @@
 # The Legend of Zelda: A Link to the Past (1991)
 
 **Device:** RG DS Plus
-**Category:** Interactive UI
 **Status:** Released
 **Verification:** Hardware-tested (developer)
 **Last reviewed:** 2026-12-01
@@ -13,7 +12,7 @@
 | Field | Value |
 | --- | --- |
 | Base | `snesrev/zelda3`, via `samyost1/zelda3-android` (`dual-screen`) and `u/Haseoweasel`'s `Zelda3_RGDS` |
-| Firmware tested | BananaOS |
+| Firmware | BananaOS |
 | Stack | Native ARM64, OpenGL ES |
 | Version | v1.0.1 (2026-11-29) |
 | Top screen | Gameplay in 4:3, optional CRT filter |
