@@ -19,6 +19,8 @@ Grouped by device. Evidence links, install requirements and limitations are on e
 | **[Diablo II](ports/diablo-ii.md)** | Not specified ¹ | Continuous world across both panels | Released · hardware-tested | [Release](https://github.com/LPF970915/Diablo-II-for-RGDSplus/releases) |
 | **[Slay the Spire](ports/slay-the-spire.md)** | Not specified ¹ | Hand and action area | Experimental · hardware-tested (partial) | [Build](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases) |
 | **[The Legend of Zelda: A Link to the Past](ports/zelda3.md)** | BananaOS | Items, map, counters, hearts, settings | Released · hardware-tested | [Release](https://github.com/Luiz-Wendland/zelda3-rgds/releases) |
+| **[The Ultimate Doom — Doom DS Plus](ports/doom-ds-plus.md)** | BananaOS 0.6.0.1 | Automap, original HUD, touch weapon selection | Released · hardware-tested | [Release](https://github.com/itsmeikorka/Doom-DS-Plus/releases/tag/v1.0.0) |
+| **[Doom / Doom II — UZDoom](ports/uzdoom.md)** | BananaOS 0.5.0.1 | Engine-drawn automap and status bar | Released · hardware-tested | [Release](https://github.com/GASQBDUV/uzdoom-bananaos/releases/tag/v1.1.1) |
 
 ### RG DS (original)
 
@@ -30,7 +32,7 @@ Grouped by device. Evidence links, install requirements and limitations are on e
 
 `State` is the author's release label plus the evidence behind it: `declared` means documented by the developer with no linked hardware report; `hardware-tested` means the developer reports testing on the device; `(partial)` or `(earlier build)` narrow that claim to part of the game or to a package older than the published one.
 
-No hardware test was run for this catalog; last reviewed 2026-12-01. No public dual-screen capture beyond Zelda3's was located during the review.
+No hardware test was run for this catalog. Initial catalog review: 2026-12-01; Doom DS Plus and UZDoom entries added on 2026-12-05. See individual pages for evidence, review dates and captures.
 
 ## Not catalogued
 
