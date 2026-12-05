@@ -19,8 +19,8 @@ Grouped by device. Evidence links, install requirements and limitations are on e
 | **[Diablo II](ports/diablo-ii.md)** | Not specified ¹ | Continuous world across both panels | Released · hardware-tested | [Release](https://github.com/LPF970915/Diablo-II-for-RGDSplus/releases) |
 | **[Slay the Spire](ports/slay-the-spire.md)** | Not specified ¹ | Hand and action area | Experimental · hardware-tested (partial) | [Build](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/releases) |
 | **[The Legend of Zelda: A Link to the Past](ports/zelda3.md)** | BananaOS | Items, map, counters, hearts, settings | Released · hardware-tested | [Release](https://github.com/Luiz-Wendland/zelda3-rgds/releases) |
-| **[The Legend of Zelda: Ocarina of Time](ports/oot-rgds.md)** | BananaOS 0.6.0.1 | Interactive map, status, item shortcuts, settings | Released · hardware-tested (partial) | [Release](https://github.com/Luiz-Wendland/oot-rgds/releases/tag/v1.0.0) |
-| **[Super Mario 64](ports/sm64-rgds.md)** | BananaOS 0.6.0.1 | Live level map, HUD, music information, settings | Released · hardware-tested (partial) | [Release](https://github.com/Luiz-Wendland/sm64-rgds/releases/tag/v1.0.0) |
+| **[The Legend of Zelda: Ocarina of Time](ports/oot-rgds.md)** | BananaOS 0.6.0.1 | Interactive map, status HUD, touch item shortcuts, settings | Released · hardware-tested | [Release](https://github.com/Luiz-Wendland/oot-rgds/releases/tag/v1.0.0) |
+| **[Super Mario 64](ports/sm64-rgds.md)** | BananaOS 0.6.0.1 | Illustrated level maps, player marker, HUD, music, settings | Released · hardware-tested | [Release](https://github.com/Luiz-Wendland/sm64-rgds/releases/tag/v1.0.0) |
 | **[The Ultimate Doom — Doom DS Plus](ports/doom-ds-plus.md)** | BananaOS 0.6.0.1 | Automap, original HUD, touch weapon selection | Released · hardware-tested | [Release](https://github.com/itsmeikorka/Doom-DS-Plus/releases/tag/v1.0.0) |
 | **[Doom / Doom II — UZDoom](ports/uzdoom.md)** | BananaOS 0.5.0.1 | Engine-drawn automap and status bar | Released · hardware-tested | [Release](https://github.com/GASQBDUV/uzdoom-bananaos/releases/tag/v1.1.1) |
 
@@ -32,7 +32,7 @@ Grouped by device. Evidence links, install requirements and limitations are on e
 
 ¹ The developer documents the stack (Linux/Wayland on the dual 1024×768 panels) but not an exact firmware build.
 
-`State` is the author's release label plus the evidence behind it: `declared` means documented by the developer with no linked hardware report; `hardware-tested` means the developer reports testing on the device; `(partial)` or `(earlier build)` narrow that claim to part of the game or to a package older than the published one.
+`State` is the author's release label plus the evidence behind it: `declared` means documented by the developer with no linked hardware report; `hardware-tested` means the developer reports testing on the device; `(partial)` or `(earlier build)` indicate specifically limited evidence or tests of a package older than the published one. `Hardware-tested` does not imply a complete playthrough or guaranteed frame rate; each port page describes the actual scope of testing.
 
 No hardware test was run for this catalog. Initial catalog review: 2026-12-01; Doom DS Plus, UZDoom, OoT RGDS and SM64 RGDS entries added on 2026-12-05. Capture links reviewed on 2026-12-05. Capture links are listed only when a publicly accessible still image is available and documented as showing the actual RG DS or RG DS Plus dual-screen Linux port. Videos, generic game images and unverified media are not listed as captures. Entries without a qualifying image remain in the catalog.
 
