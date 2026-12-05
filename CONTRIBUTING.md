@@ -2,6 +2,19 @@
 
 This repository is a factual catalog of game ports with device-specific dual-screen support. Pull requests are welcome. Please follow the rules below.
 
+## Commit messages
+
+All commits must follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/). Use `type(scope): description`, with a short imperative description in English. Choose the type that reflects the actual change; scopes are optional under the specification but encouraged here.
+
+Examples:
+
+- `feat(catalog): add a native dual-screen port`
+- `fix(links): correct a release URL`
+- `docs(ports): clarify device compatibility`
+- `chore(repo): update repository metadata`
+
+Apply the same convention to squash-merge commit messages and avoid rewriting published history merely to normalize older messages.
+
 ## Inclusion checklist
 
 - [ ] An **existing game**, not a homebrew originally created for the device.
