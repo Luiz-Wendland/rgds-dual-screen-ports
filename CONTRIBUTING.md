@@ -31,6 +31,10 @@ These are mandatory for every entry:
 
 Do not upgrade a verification level without linking the evidence that supports it. Do not record firmware compatibility for another system without a real test.
 
+## Optional capture links
+
+Include only publicly accessible still images (photos or screenshots) documented as showing the actual RG DS or RG DS Plus dual-screen Linux port. Do not use videos, generic game screenshots, mockups, indirect references or unverified media as captures. If no qualifying image is available, omit the Capture line; this does not change the entry's verification level or eligibility.
+
 ## Entry template
 
 Create `ports/<slug>.md` and add one row to the matching device table in `README.md`.
@@ -45,7 +49,7 @@ Create `ports/<slug>.md` and add one row to the matching device table in `README
 
 - Evidence: [link to the exact declaration, release, commit or demo]
 - Repository: [link]
-- Capture: [link, or "none published separately"]
+- Capture: [direct still-image link, optionally a gallery; omit this line if no qualifying image exists]
 
 | Field | Value |
 | --- | --- |

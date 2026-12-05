@@ -7,7 +7,6 @@
 
 - Evidence: [project README](https://github.com/LPF970915/Stardew-Valley-for-RGDSplus#readme), [20261019-01 release notes](https://github.com/LPF970915/Stardew-Valley-for-RGDSplus/blob/main/docs/RELEASE_20261019-01.zh-CN.md)
 - Repository: https://github.com/LPF970915/Stardew-Valley-for-RGDSplus
-- Capture: Ten real-device captures are reported in the release notes but not linked. [Reported developer release video on Bilibili](https://www.bilibili.com/video/BV1mUpU6VEJD) (2026-10-15, earlier release; [source identifying the video](https://post.smzdm.com/p/ae6q6x9q/)); direct access could not be verified. The repository's port thumbnail shows only one game view and is not dual-screen evidence.
 
 | Field | Value |
 | --- | --- |

@@ -7,7 +7,6 @@
 
 - Evidence: [project README](https://github.com/LPF970915/Diablo-II-for-RGDSplus#readme), [RC49 notes](https://github.com/LPF970915/Diablo-II-for-RGDSplus/blob/main/docs/RC49.md)
 - Repository: https://github.com/LPF970915/Diablo-II-for-RGDSplus
-- Capture: No public dual-screen capture located in the reviewed repository, releases, issues or public search results.
 
 | Field | Value |
 | --- | --- |

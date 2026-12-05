@@ -7,7 +7,6 @@
 
 - Evidence: [v1.1.1 README](https://github.com/GASQBDUV/uzdoom-bananaos/blob/v1.1.1/README.md), [v1.1.1 release](https://github.com/GASQBDUV/uzdoom-bananaos/releases/tag/v1.1.1), [technical notes and device measurements](https://github.com/GASQBDUV/uzdoom-bananaos/blob/v1.1.1/docs/HOW-IT-WORKS.md)
 - Repository: https://github.com/GASQBDUV/uzdoom-bananaos
-- Capture: No public dual-screen capture located in the reviewed repository, releases, issues or public search results; the technical notes document device measurements, not visual evidence.
 
 | Field | Value |
 | --- | --- |

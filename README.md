@@ -32,7 +32,7 @@ Grouped by device. Evidence links, install requirements and limitations are on e
 
 `State` is the author's release label plus the evidence behind it: `declared` means documented by the developer with no linked hardware report; `hardware-tested` means the developer reports testing on the device; `(partial)` or `(earlier build)` narrow that claim to part of the game or to a package older than the published one.
 
-No hardware test was run for this catalog. Initial catalog review: 2026-12-01; Doom DS Plus and UZDoom entries added on 2026-12-05. Capture links reviewed on 2026-12-05. Individual pages distinguish device captures, developer demonstrations, older builds, unverified playback and missing media; no generic game screenshots are treated as dual-screen evidence.
+No hardware test was run for this catalog. Initial catalog review: 2026-12-01; Doom DS Plus and UZDoom entries added on 2026-12-05. Capture links reviewed on 2026-12-05. Capture links are listed only when a publicly accessible still image is available and documented as showing the actual RG DS or RG DS Plus dual-screen Linux port. Videos, generic game images and unverified media are not listed as captures. Entries without a qualifying image remain in the catalog.
 
 ## Not catalogued
 

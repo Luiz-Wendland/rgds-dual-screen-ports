@@ -7,7 +7,6 @@
 
 - Evidence: [project README](https://github.com/aumVilohm/red-alert-ds-plus#readme), [1.0 release](https://github.com/aumVilohm/red-alert-ds-plus/releases)
 - Repository: https://github.com/aumVilohm/red-alert-ds-plus
-- Capture: [Developer's Reddit demonstration](https://www.reddit.com/r/SBCGaming/comments/1xbj4k2/i_adapted_classic_red_alert_for_both_screens_of/) — author post with attached media, 2026-10-21; video playback and physical test not independently checked.
 
 | Field | Value |
 | --- | --- |
@@ -26,4 +25,4 @@ The package covers both campaigns and the Counterstrike and The Aftermath expans
 
 ## Limitations
 
-The developer documents the port and required firmware and published a media post. Its video playback and physical test scope have not been independently checked for this catalog, so the row stays `Declared`. The ready-to-copy output must be rebuilt if the preparation step is repeated.
+The developer documents the port and required firmware, but no independently checked physical test is linked in this catalog, so the row stays `Declared`. The ready-to-copy output must be rebuilt if the preparation step is repeated.

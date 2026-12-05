@@ -7,7 +7,6 @@
 
 - Evidence: [project README, compatibility table](https://github.com/PatchDev-AM2ARM/AM2ARM#compatibility), [1.6.3 Beta 1 release](https://github.com/PatchDev-AM2ARM/AM2ARM/releases/tag/v1.6.3)
 - Repository: https://github.com/PatchDev-AM2ARM/AM2ARM
-- Capture: No public capture specifically demonstrating the original RG DS running the Linux dual-screen edition was located; Android demonstrations do not establish Linux behavior.
 
 | Field | Value |
 | --- | --- |

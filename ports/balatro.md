@@ -7,7 +7,6 @@
 
 - Evidence: [project README](https://github.com/LPF970915/Balatro-for-RGDSplus#readme), [R4.5 release](https://github.com/LPF970915/Balatro-for-RGDSplus/releases/tag/r4.5)
 - Repository: https://github.com/LPF970915/Balatro-for-RGDSplus
-- Capture: [Developer's Bilibili demonstration](https://www.bilibili.com/video/BV1ndet6MERm/) (2026-09-19, R4.4, earlier than catalogued R4.5); page indexed, playback not independently checked. R4.5 notes describe additional real-device screenshots, not linked publicly.
 
 | Field | Value |
 | --- | --- |
