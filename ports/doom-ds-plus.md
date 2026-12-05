@@ -7,7 +7,7 @@
 
 - Evidence: [v1.0.0 README](https://github.com/itsmeikorka/Doom-DS-Plus/blob/v1.0.0/README.md), [v1.0.0 release](https://github.com/itsmeikorka/Doom-DS-Plus/releases/tag/v1.0.0)
 - Repository: https://github.com/itsmeikorka/Doom-DS-Plus
-- Capture: none linked in the reviewed README or release
+- Capture: No public dual-screen capture located in the reviewed repository, releases, issues or public search results. The documented screenshot feature does not itself establish a published capture.
 
 | Field | Value |
 | --- | --- |

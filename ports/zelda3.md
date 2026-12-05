@@ -7,7 +7,7 @@
 
 - Evidence: [project README](https://github.com/Luiz-Wendland/zelda3-rgds#readme), [v1.0.1 release](https://github.com/Luiz-Wendland/zelda3-rgds/releases/tag/v1.0.1), [changelog](https://github.com/Luiz-Wendland/zelda3-rgds/blob/main/CHANGELOG.md)
 - Repository: https://github.com/Luiz-Wendland/zelda3-rgds
-- Capture: [project screenshots](https://github.com/Luiz-Wendland/zelda3-rgds/tree/main/docs/screenshots)
+- Capture: [Gameplay](https://github.com/Luiz-Wendland/zelda3-rgds/blob/main/docs/screenshots/gameplay.png), [map](https://github.com/Luiz-Wendland/zelda3-rgds/blob/main/docs/screenshots/map.png), [full screenshot gallery](https://github.com/Luiz-Wendland/zelda3-rgds/tree/main/docs/screenshots) — developer documents capture on RG DS Plus with BananaOS.
 
 | Field | Value |
 | --- | --- |

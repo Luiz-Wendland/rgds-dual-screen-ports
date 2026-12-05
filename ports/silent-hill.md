@@ -7,7 +7,7 @@
 
 - Evidence: [project README](https://github.com/aumVilohm/silent-hill-ds-plus#readme), [1.0 release](https://github.com/aumVilohm/silent-hill-ds-plus/releases)
 - Repository: https://github.com/aumVilohm/silent-hill-ds-plus
-- Capture: none published separately; the release notes describe the two-screen layout
+- Capture: [Developer's Reddit demonstration](https://www.reddit.com/r/SBCGaming/comments/1x7mkqn/i_made_silent_hill_ds_a_dualscreen_silent_hill/) — author post with attached media, 2026-10-16; video playback not independently checked.
 
 | Field | Value |
 | --- | --- |

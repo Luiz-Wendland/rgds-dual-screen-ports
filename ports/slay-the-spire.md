@@ -7,7 +7,7 @@
 
 - Evidence: [project README](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus#readme), [20260924-02 release notes](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/blob/main/docs/RELEASE_20260924-02.md), [acceptance ledger](https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus/blob/main/docs/RGDSPLUS_ACCEPTANCE_MATRIX.zh-CN.md)
 - Repository: https://github.com/LPF970915/Slay-the-Spire-for-RGDSplus
-- Capture: none published separately
+- Capture: [Developer's Bilibili preview](https://www.bilibili.com/video/BV1bJhh6UEUE/) (2026-09-21, before the catalogued release); page indexed, playback not independently checked.
 
 | Field | Value |
 | --- | --- |
