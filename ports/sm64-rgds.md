@@ -22,6 +22,18 @@ Native ARM64 adaptation of Super Mario 64 for the RG DS Plus, building on GASQBD
 | Touchscreen | Yes: settings navigation and editing |
 | Required original data | Legally obtained USA 1.0 N64 ROM (`sm64ex-alo-exp/baserom.us.z64`) |
 
+## Screenshots
+
+| Top screen — Castle Grounds | Bottom screen — minimap and HUD |
+| :---: | :---: |
+| [![Top screen — Castle Grounds](https://raw.githubusercontent.com/Luiz-Wendland/sm64-rgds/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/gameplay.png)](https://github.com/Luiz-Wendland/sm64-rgds/blob/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/gameplay.png) | [![Bottom screen — minimap and HUD](https://raw.githubusercontent.com/Luiz-Wendland/sm64-rgds/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/map.png)](https://github.com/Luiz-Wendland/sm64-rgds/blob/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/map.png) |
+
+| Presets | Audio settings |
+| :---: | :---: |
+| [![Presets](https://raw.githubusercontent.com/Luiz-Wendland/sm64-rgds/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/presets.png)](https://github.com/Luiz-Wendland/sm64-rgds/blob/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/presets.png) | [![Audio settings](https://raw.githubusercontent.com/Luiz-Wendland/sm64-rgds/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/audio.png)](https://github.com/Luiz-Wendland/sm64-rgds/blob/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots/audio.png) |
+
+The developer documents the gameplay and map as a simultaneous capture of both displays on RG DS Plus running BananaOS 0.6.0.1. Select any image to view it at full size, or browse the [original gallery](https://github.com/Luiz-Wendland/sm64-rgds/tree/df85b92166fd3644fce462152e66673dbff10827/docs/screenshots).
+
 ## Notes
 
 The port retains the original 30 Hz game logic while offering interpolated 60 FPS presentation. Illustrated level maps are supported alongside a terrain-map fallback. Image presets, button remapping, audio settings and the original save system are preserved.

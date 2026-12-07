@@ -22,6 +22,18 @@ Native ARM64 adaptation of Ocarina of Time for the RG DS Plus, derived from the 
 | Touchscreen | Yes: map, item shortcuts and settings navigation/editing |
 | Required original data | Legally obtained USA 1.0 N64 ROM (`oot-rgds-plus/baserom.z64`) |
 
+## Screenshots
+
+| Top screen — Kokiri Forest | Bottom screen — map and HUD |
+| :---: | :---: |
+| [![Top screen — Kokiri Forest](https://raw.githubusercontent.com/Luiz-Wendland/oot-rgds/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/gameplay.png)](https://github.com/Luiz-Wendland/oot-rgds/blob/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/gameplay.png) | [![Bottom screen — map and HUD](https://raw.githubusercontent.com/Luiz-Wendland/oot-rgds/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/map.png)](https://github.com/Luiz-Wendland/oot-rgds/blob/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/map.png) |
+
+| First-launch asset preparation | Title screen | Presets |
+| :---: | :---: | :---: |
+| [![First-launch asset preparation](https://raw.githubusercontent.com/Luiz-Wendland/oot-rgds/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/first-launch.png)](https://github.com/Luiz-Wendland/oot-rgds/blob/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/first-launch.png) | [![Title screen](https://raw.githubusercontent.com/Luiz-Wendland/oot-rgds/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/title.png)](https://github.com/Luiz-Wendland/oot-rgds/blob/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/title.png) | [![Presets](https://raw.githubusercontent.com/Luiz-Wendland/oot-rgds/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/presets.png)](https://github.com/Luiz-Wendland/oot-rgds/blob/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots/presets.png) |
+
+The developer documents the gameplay and map as a simultaneous capture of both displays on RG DS Plus running BananaOS 0.6.0.1. Select any image to view it at full size, or browse the [original gallery](https://github.com/Luiz-Wendland/oot-rgds/tree/d84d4b1365e6672efda7fa32f743d7375d8f4798/docs/screenshots).
+
 ## Notes
 
 The original 20 Hz game logic is retained, with 20, 30 and 60 FPS presentation targets. Image presets, button remapping and audio settings are available through the in-game menu. The port uses the native save system.
